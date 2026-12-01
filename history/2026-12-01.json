@@ -1,11 +1,11 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-11-28T04:07:48+00:00",
+  "generated_at": "2026-12-01T11:07:07+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-11-28",
+    "as_of": "2026-12-01",
     "scanned": 40,
     "with_activity": 36,
     "accumulating": [
@@ -35,30 +35,30 @@
       {
         "ticker": "AAPL",
         "score": -1.0,
-        "net_shares": -379459,
+        "net_shares": -378020,
         "buys": 0,
-        "sells": 24
+        "sells": 23
       },
       {
         "ticker": "MSFT",
         "score": -1.0,
-        "net_shares": -147809,
+        "net_shares": -61284,
         "buys": 0,
-        "sells": 20
+        "sells": 12
       },
       {
         "ticker": "NVDA",
         "score": -1.0,
-        "net_shares": -4362118,
+        "net_shares": -3683617,
         "buys": 0,
-        "sells": 37
+        "sells": 31
       },
       {
         "ticker": "AMZN",
         "score": -1.0,
-        "net_shares": -72372,
+        "net_shares": -71372,
         "buys": 0,
-        "sells": 55
+        "sells": 54
       },
       {
         "ticker": "GOOGL",
@@ -105,16 +105,16 @@
       {
         "ticker": "V",
         "score": -1.0,
-        "net_shares": -101689,
+        "net_shares": -93786,
         "buys": 0,
-        "sells": 14
+        "sells": 12
       },
       {
         "ticker": "MA",
         "score": -1.0,
-        "net_shares": -13565,
+        "net_shares": -12642,
         "buys": 0,
-        "sells": 7
+        "sells": 6
       },
       {
         "ticker": "COST",
@@ -161,9 +161,9 @@
       {
         "ticker": "WMT",
         "score": -1.0,
-        "net_shares": -249603,
+        "net_shares": -245653,
         "buys": 0,
-        "sells": 20
+        "sells": 19
       },
       {
         "ticker": "KO",
@@ -176,19 +176,19 @@
     "by_ticker": {
       "AAPL": {
         "score": -1.0,
-        "net_shares": -379459
+        "net_shares": -378020
       },
       "MSFT": {
         "score": -1.0,
-        "net_shares": -147809
+        "net_shares": -61284
       },
       "NVDA": {
         "score": -1.0,
-        "net_shares": -4362118
+        "net_shares": -3683617
       },
       "AMZN": {
         "score": -1.0,
-        "net_shares": -72372
+        "net_shares": -71372
       },
       "GOOGL": {
         "score": -1.0,
@@ -216,11 +216,11 @@
       },
       "V": {
         "score": -1.0,
-        "net_shares": -101689
+        "net_shares": -93786
       },
       "MA": {
         "score": -1.0,
-        "net_shares": -13565
+        "net_shares": -12642
       },
       "COST": {
         "score": -1.0,
@@ -248,7 +248,7 @@
       },
       "WMT": {
         "score": -1.0,
-        "net_shares": -249603
+        "net_shares": -245653
       },
       "KO": {
         "score": -1.0,
@@ -292,7 +292,7 @@
       },
       "QCOM": {
         "score": -1.0,
-        "net_shares": -35023
+        "net_shares": -34815
       },
       "TXN": {
         "score": -1.0,
@@ -300,11 +300,11 @@
       },
       "DIS": {
         "score": -1.0,
-        "net_shares": -366996
+        "net_shares": -363378
       },
       "VZ": {
         "score": -1.0,
-        "net_shares": -12100
+        "net_shares": -11000
       },
       "NKE": {
         "score": -1.0,
