@@ -1,14 +1,21 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T21:43:13+00:00",
+  "generated_at": "2026-12-04T11:11:52+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "scanned": 40,
     "with_activity": 36,
     "accumulating": [
+      {
+        "ticker": "CRM",
+        "score": 1.0,
+        "net_shares": 4176,
+        "buys": 1,
+        "sells": 0
+      },
       {
         "ticker": "INTC",
         "score": 1.0,
@@ -49,9 +56,9 @@
       {
         "ticker": "NVDA",
         "score": -1.0,
-        "net_shares": -2083617,
+        "net_shares": -1461378,
         "buys": 0,
-        "sells": 24
+        "sells": 20
       },
       {
         "ticker": "AMZN",
@@ -63,16 +70,16 @@
       {
         "ticker": "GOOGL",
         "score": -1.0,
-        "net_shares": -465,
+        "net_shares": -547,
         "buys": 0,
-        "sells": 3
+        "sells": 4
       },
       {
         "ticker": "META",
         "score": -1.0,
-        "net_shares": -170532,
+        "net_shares": -171998,
         "buys": 0,
-        "sells": 105
+        "sells": 110
       },
       {
         "ticker": "TSLA",
@@ -105,9 +112,9 @@
       {
         "ticker": "V",
         "score": -1.0,
-        "net_shares": -96350,
+        "net_shares": -102225,
         "buys": 0,
-        "sells": 14
+        "sells": 15
       },
       {
         "ticker": "MA",
@@ -184,7 +191,7 @@
       },
       "NVDA": {
         "score": -1.0,
-        "net_shares": -2083617
+        "net_shares": -1461378
       },
       "AMZN": {
         "score": -1.0,
@@ -192,11 +199,11 @@
       },
       "GOOGL": {
         "score": -1.0,
-        "net_shares": -465
+        "net_shares": -547
       },
       "META": {
         "score": -1.0,
-        "net_shares": -170532
+        "net_shares": -171998
       },
       "TSLA": {
         "score": -1.0,
@@ -216,7 +223,7 @@
       },
       "V": {
         "score": -1.0,
-        "net_shares": -96350
+        "net_shares": -102225
       },
       "MA": {
         "score": -1.0,
@@ -263,8 +270,8 @@
         "net_shares": -125000
       },
       "CRM": {
-        "score": -0.037,
-        "net_shares": -324
+        "score": 1.0,
+        "net_shares": 4176
       },
       "CVX": {
         "score": -1.0,
@@ -300,7 +307,7 @@
       },
       "DIS": {
         "score": -1.0,
-        "net_shares": -374793
+        "net_shares": -377193
       },
       "VZ": {
         "score": -1.0,
