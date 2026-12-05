@@ -1,11 +1,11 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T11:11:52+00:00",
+  "generated_at": "2026-12-05T03:45:25+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "scanned": 40,
     "with_activity": 36,
     "accumulating": [
@@ -42,9 +42,9 @@
       {
         "ticker": "AAPL",
         "score": -1.0,
-        "net_shares": -493090,
+        "net_shares": -495488,
         "buys": 0,
-        "sells": 36
+        "sells": 37
       },
       {
         "ticker": "MSFT",
@@ -63,9 +63,9 @@
       {
         "ticker": "AMZN",
         "score": -1.0,
-        "net_shares": -71372,
+        "net_shares": -72372,
         "buys": 0,
-        "sells": 54
+        "sells": 55
       },
       {
         "ticker": "GOOGL",
@@ -168,9 +168,9 @@
       {
         "ticker": "WMT",
         "score": -1.0,
-        "net_shares": -286615,
+        "net_shares": -289835,
         "buys": 0,
-        "sells": 22
+        "sells": 23
       },
       {
         "ticker": "KO",
@@ -183,7 +183,7 @@
     "by_ticker": {
       "AAPL": {
         "score": -1.0,
-        "net_shares": -493090
+        "net_shares": -495488
       },
       "MSFT": {
         "score": -1.0,
@@ -195,7 +195,7 @@
       },
       "AMZN": {
         "score": -1.0,
-        "net_shares": -71372
+        "net_shares": -72372
       },
       "GOOGL": {
         "score": -1.0,
@@ -255,7 +255,7 @@
       },
       "WMT": {
         "score": -1.0,
-        "net_shares": -286615
+        "net_shares": -289835
       },
       "KO": {
         "score": -1.0,
