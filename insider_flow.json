@@ -1,13 +1,13 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T03:45:25+00:00",
+  "generated_at": "2026-12-08T07:50:29+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-05",
+    "as_of": "2026-12-08",
     "scanned": 40,
-    "with_activity": 36,
+    "with_activity": 35,
     "accumulating": [
       {
         "ticker": "CRM",
@@ -42,9 +42,9 @@
       {
         "ticker": "AAPL",
         "score": -1.0,
-        "net_shares": -495488,
+        "net_shares": -494050,
         "buys": 0,
-        "sells": 37
+        "sells": 36
       },
       {
         "ticker": "MSFT",
@@ -77,16 +77,9 @@
       {
         "ticker": "META",
         "score": -1.0,
-        "net_shares": -171998,
+        "net_shares": -166644,
         "buys": 0,
-        "sells": 110
-      },
-      {
-        "ticker": "TSLA",
-        "score": -1.0,
-        "net_shares": -2606,
-        "buys": 0,
-        "sells": 1
+        "sells": 89
       },
       {
         "ticker": "AVGO",
@@ -112,9 +105,9 @@
       {
         "ticker": "V",
         "score": -1.0,
-        "net_shares": -102225,
+        "net_shares": -128366,
         "buys": 0,
-        "sells": 15
+        "sells": 19
       },
       {
         "ticker": "MA",
@@ -147,9 +140,9 @@
       {
         "ticker": "NFLX",
         "score": -1.0,
-        "net_shares": -89744,
+        "net_shares": -89024,
         "buys": 0,
-        "sells": 10
+        "sells": 9
       },
       {
         "ticker": "AMD",
@@ -178,12 +171,19 @@
         "net_shares": -263665,
         "buys": 0,
         "sells": 10
+      },
+      {
+        "ticker": "ADBE",
+        "score": -1.0,
+        "net_shares": -125000,
+        "buys": 0,
+        "sells": 12
       }
     ],
     "by_ticker": {
       "AAPL": {
         "score": -1.0,
-        "net_shares": -495488
+        "net_shares": -494050
       },
       "MSFT": {
         "score": -1.0,
@@ -203,11 +203,7 @@
       },
       "META": {
         "score": -1.0,
-        "net_shares": -171998
-      },
-      "TSLA": {
-        "score": -1.0,
-        "net_shares": -2606
+        "net_shares": -166644
       },
       "AVGO": {
         "score": -1.0,
@@ -223,7 +219,7 @@
       },
       "V": {
         "score": -1.0,
-        "net_shares": -102225
+        "net_shares": -128366
       },
       "MA": {
         "score": -1.0,
@@ -243,7 +239,7 @@
       },
       "NFLX": {
         "score": -1.0,
-        "net_shares": -89744
+        "net_shares": -89024
       },
       "AMD": {
         "score": -1.0,
@@ -291,7 +287,7 @@
       },
       "CSCO": {
         "score": -1.0,
-        "net_shares": -506006
+        "net_shares": -503732
       },
       "INTC": {
         "score": 1.0,
@@ -311,7 +307,7 @@
       },
       "VZ": {
         "score": -1.0,
-        "net_shares": -12100
+        "net_shares": -11000
       },
       "NKE": {
         "score": -1.0,
