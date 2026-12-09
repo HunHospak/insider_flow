@@ -1,13 +1,13 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T07:50:29+00:00",
+  "generated_at": "2026-12-09T07:00:32+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-09",
     "scanned": 40,
-    "with_activity": 35,
+    "with_activity": 34,
     "accumulating": [
       {
         "ticker": "CRM",
@@ -77,9 +77,9 @@
       {
         "ticker": "META",
         "score": -1.0,
-        "net_shares": -166644,
+        "net_shares": -146644,
         "buys": 0,
-        "sells": 89
+        "sells": 87
       },
       {
         "ticker": "AVGO",
@@ -105,9 +105,9 @@
       {
         "ticker": "V",
         "score": -1.0,
-        "net_shares": -128366,
+        "net_shares": -126499,
         "buys": 0,
-        "sells": 19
+        "sells": 18
       },
       {
         "ticker": "MA",
@@ -140,9 +140,9 @@
       {
         "ticker": "NFLX",
         "score": -1.0,
-        "net_shares": -89024,
+        "net_shares": -88304,
         "buys": 0,
-        "sells": 9
+        "sells": 8
       },
       {
         "ticker": "AMD",
@@ -203,7 +203,7 @@
       },
       "META": {
         "score": -1.0,
-        "net_shares": -166644
+        "net_shares": -146644
       },
       "AVGO": {
         "score": -1.0,
@@ -219,7 +219,7 @@
       },
       "V": {
         "score": -1.0,
-        "net_shares": -128366
+        "net_shares": -126499
       },
       "MA": {
         "score": -1.0,
@@ -239,7 +239,7 @@
       },
       "NFLX": {
         "score": -1.0,
-        "net_shares": -89024
+        "net_shares": -88304
       },
       "AMD": {
         "score": -1.0,
@@ -308,10 +308,6 @@
       "VZ": {
         "score": -1.0,
         "net_shares": -11000
-      },
-      "NKE": {
-        "score": -1.0,
-        "net_shares": -9876
       },
       "GE": {
         "score": -1.0,
