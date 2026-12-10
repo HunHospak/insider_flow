@@ -1,11 +1,11 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T07:00:32+00:00",
+  "generated_at": "2026-12-10T10:41:26+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "scanned": 40,
     "with_activity": 34,
     "accumulating": [
@@ -82,6 +82,13 @@
         "sells": 87
       },
       {
+        "ticker": "TSLA",
+        "score": -1.0,
+        "net_shares": -2898,
+        "buys": 0,
+        "sells": 1
+      },
+      {
         "ticker": "AVGO",
         "score": -1.0,
         "net_shares": -702190,
@@ -92,13 +99,6 @@
         "ticker": "LLY",
         "score": -1.0,
         "net_shares": -5000,
-        "buys": 0,
-        "sells": 1
-      },
-      {
-        "ticker": "JPM",
-        "score": -1.0,
-        "net_shares": -2500,
         "buys": 0,
         "sells": 1
       },
@@ -126,9 +126,9 @@
       {
         "ticker": "HD",
         "score": -1.0,
-        "net_shares": -35461,
+        "net_shares": -34786,
         "buys": 0,
-        "sells": 5
+        "sells": 4
       },
       {
         "ticker": "PG",
@@ -140,16 +140,16 @@
       {
         "ticker": "NFLX",
         "score": -1.0,
-        "net_shares": -88304,
+        "net_shares": -87584,
         "buys": 0,
-        "sells": 8
+        "sells": 7
       },
       {
         "ticker": "AMD",
         "score": -1.0,
-        "net_shares": -218557,
+        "net_shares": -123557,
         "buys": 0,
-        "sells": 71
+        "sells": 49
       },
       {
         "ticker": "JNJ",
@@ -205,6 +205,10 @@
         "score": -1.0,
         "net_shares": -146644
       },
+      "TSLA": {
+        "score": -1.0,
+        "net_shares": -2898
+      },
       "AVGO": {
         "score": -1.0,
         "net_shares": -702190
@@ -212,10 +216,6 @@
       "LLY": {
         "score": -1.0,
         "net_shares": -5000
-      },
-      "JPM": {
-        "score": -1.0,
-        "net_shares": -2500
       },
       "V": {
         "score": -1.0,
@@ -231,7 +231,7 @@
       },
       "HD": {
         "score": -1.0,
-        "net_shares": -35461
+        "net_shares": -34786
       },
       "PG": {
         "score": -1.0,
@@ -239,11 +239,11 @@
       },
       "NFLX": {
         "score": -1.0,
-        "net_shares": -88304
+        "net_shares": -87584
       },
       "AMD": {
         "score": -1.0,
-        "net_shares": -218557
+        "net_shares": -123557
       },
       "JNJ": {
         "score": -1.0,
@@ -303,7 +303,7 @@
       },
       "DIS": {
         "score": -1.0,
-        "net_shares": -377193
+        "net_shares": -379593
       },
       "VZ": {
         "score": -1.0,
