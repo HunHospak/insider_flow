@@ -1,21 +1,14 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T10:41:26+00:00",
+  "generated_at": "2026-12-11T11:43:19+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "scanned": 40,
     "with_activity": 34,
     "accumulating": [
-      {
-        "ticker": "CRM",
-        "score": 1.0,
-        "net_shares": 4176,
-        "buys": 1,
-        "sells": 0
-      },
       {
         "ticker": "INTC",
         "score": 1.0,
@@ -56,9 +49,9 @@
       {
         "ticker": "NVDA",
         "score": -1.0,
-        "net_shares": -1461378,
+        "net_shares": -1461817,
         "buys": 0,
-        "sells": 20
+        "sells": 21
       },
       {
         "ticker": "AMZN",
@@ -77,9 +70,9 @@
       {
         "ticker": "META",
         "score": -1.0,
-        "net_shares": -146644,
+        "net_shares": -148110,
         "buys": 0,
-        "sells": 87
+        "sells": 92
       },
       {
         "ticker": "TSLA",
@@ -191,7 +184,7 @@
       },
       "NVDA": {
         "score": -1.0,
-        "net_shares": -1461378
+        "net_shares": -1461817
       },
       "AMZN": {
         "score": -1.0,
@@ -203,7 +196,7 @@
       },
       "META": {
         "score": -1.0,
-        "net_shares": -146644
+        "net_shares": -148110
       },
       "TSLA": {
         "score": -1.0,
@@ -266,8 +259,8 @@
         "net_shares": -125000
       },
       "CRM": {
-        "score": 1.0,
-        "net_shares": 4176
+        "score": -0.942,
+        "net_shares": -134549
       },
       "CVX": {
         "score": -1.0,
@@ -287,7 +280,7 @@
       },
       "CSCO": {
         "score": -1.0,
-        "net_shares": -503732
+        "net_shares": -501937
       },
       "INTC": {
         "score": 1.0,
@@ -295,7 +288,7 @@
       },
       "QCOM": {
         "score": -1.0,
-        "net_shares": -35024
+        "net_shares": -32524
       },
       "TXN": {
         "score": -1.0,
