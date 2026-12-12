@@ -1,11 +1,11 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T11:43:19+00:00",
+  "generated_at": "2026-12-12T11:56:43+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "scanned": 40,
     "with_activity": 34,
     "accumulating": [
@@ -35,9 +35,9 @@
       {
         "ticker": "AAPL",
         "score": -1.0,
-        "net_shares": -494050,
+        "net_shares": -496448,
         "buys": 0,
-        "sells": 36
+        "sells": 37
       },
       {
         "ticker": "MSFT",
@@ -176,7 +176,7 @@
     "by_ticker": {
       "AAPL": {
         "score": -1.0,
-        "net_shares": -494050
+        "net_shares": -496448
       },
       "MSFT": {
         "score": -1.0,
