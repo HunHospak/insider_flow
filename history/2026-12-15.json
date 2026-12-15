@@ -1,11 +1,11 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T11:56:43+00:00",
+  "generated_at": "2026-12-15T16:11:06+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-12",
+    "as_of": "2026-12-15",
     "scanned": 40,
     "with_activity": 34,
     "accumulating": [
@@ -35,23 +35,23 @@
       {
         "ticker": "AAPL",
         "score": -1.0,
-        "net_shares": -496448,
+        "net_shares": -495010,
         "buys": 0,
-        "sells": 37
+        "sells": 36
       },
       {
         "ticker": "MSFT",
         "score": -1.0,
-        "net_shares": -61284,
+        "net_shares": -19610,
         "buys": 0,
-        "sells": 12
+        "sells": 6
       },
       {
         "ticker": "NVDA",
         "score": -1.0,
-        "net_shares": -1461817,
+        "net_shares": -1469268,
         "buys": 0,
-        "sells": 21
+        "sells": 24
       },
       {
         "ticker": "AMZN",
@@ -70,9 +70,9 @@
       {
         "ticker": "META",
         "score": -1.0,
-        "net_shares": -148110,
+        "net_shares": -126535,
         "buys": 0,
-        "sells": 92
+        "sells": 86
       },
       {
         "ticker": "TSLA",
@@ -140,9 +140,9 @@
       {
         "ticker": "AMD",
         "score": -1.0,
-        "net_shares": -123557,
+        "net_shares": -106296,
         "buys": 0,
-        "sells": 49
+        "sells": 40
       },
       {
         "ticker": "JNJ",
@@ -176,15 +176,15 @@
     "by_ticker": {
       "AAPL": {
         "score": -1.0,
-        "net_shares": -496448
+        "net_shares": -495010
       },
       "MSFT": {
         "score": -1.0,
-        "net_shares": -61284
+        "net_shares": -19610
       },
       "NVDA": {
         "score": -1.0,
-        "net_shares": -1461817
+        "net_shares": -1469268
       },
       "AMZN": {
         "score": -1.0,
@@ -196,7 +196,7 @@
       },
       "META": {
         "score": -1.0,
-        "net_shares": -148110
+        "net_shares": -126535
       },
       "TSLA": {
         "score": -1.0,
@@ -236,7 +236,7 @@
       },
       "AMD": {
         "score": -1.0,
-        "net_shares": -123557
+        "net_shares": -106296
       },
       "JNJ": {
         "score": -1.0,
@@ -280,7 +280,7 @@
       },
       "CSCO": {
         "score": -1.0,
-        "net_shares": -501937
+        "net_shares": -500945
       },
       "INTC": {
         "score": 1.0,
@@ -300,11 +300,11 @@
       },
       "VZ": {
         "score": -1.0,
-        "net_shares": -11000
+        "net_shares": -9900
       },
       "GE": {
         "score": -1.0,
-        "net_shares": -24819
+        "net_shares": -35019
       },
       "BA": {
         "score": 0.594,
