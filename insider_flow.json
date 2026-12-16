@@ -1,11 +1,11 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T16:11:06+00:00",
+  "generated_at": "2026-12-16T09:56:48+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "scanned": 40,
     "with_activity": 34,
     "accumulating": [
@@ -168,9 +168,9 @@
       {
         "ticker": "ADBE",
         "score": -1.0,
-        "net_shares": -125000,
+        "net_shares": -50500,
         "buys": 0,
-        "sells": 12
+        "sells": 7
       }
     ],
     "by_ticker": {
@@ -256,7 +256,7 @@
       },
       "ADBE": {
         "score": -1.0,
-        "net_shares": -125000
+        "net_shares": -50500
       },
       "CRM": {
         "score": -0.942,
@@ -275,12 +275,12 @@
         "net_shares": -40619
       },
       "ORCL": {
-        "score": -0.181,
-        "net_shares": -11075
+        "score": -0.004,
+        "net_shares": -193
       },
       "CSCO": {
         "score": -1.0,
-        "net_shares": -500945
+        "net_shares": -519545
       },
       "INTC": {
         "score": 1.0,
