@@ -1,13 +1,13 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T09:56:48+00:00",
+  "generated_at": "2026-12-17T02:42:09+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "scanned": 40,
-    "with_activity": 34,
+    "with_activity": 33,
     "accumulating": [
       {
         "ticker": "INTC",
@@ -49,9 +49,9 @@
       {
         "ticker": "NVDA",
         "score": -1.0,
-        "net_shares": -1469268,
+        "net_shares": -1434350,
         "buys": 0,
-        "sells": 24
+        "sells": 21
       },
       {
         "ticker": "AMZN",
@@ -140,9 +140,9 @@
       {
         "ticker": "AMD",
         "score": -1.0,
-        "net_shares": -106296,
+        "net_shares": -113796,
         "buys": 0,
-        "sells": 40
+        "sells": 41
       },
       {
         "ticker": "JNJ",
@@ -154,9 +154,9 @@
       {
         "ticker": "WMT",
         "score": -1.0,
-        "net_shares": -289835,
+        "net_shares": -273810,
         "buys": 0,
-        "sells": 23
+        "sells": 19
       },
       {
         "ticker": "KO",
@@ -166,9 +166,9 @@
         "sells": 10
       },
       {
-        "ticker": "ADBE",
+        "ticker": "CVX",
         "score": -1.0,
-        "net_shares": -50500,
+        "net_shares": -190329,
         "buys": 0,
         "sells": 7
       }
@@ -184,7 +184,7 @@
       },
       "NVDA": {
         "score": -1.0,
-        "net_shares": -1469268
+        "net_shares": -1434350
       },
       "AMZN": {
         "score": -1.0,
@@ -236,7 +236,7 @@
       },
       "AMD": {
         "score": -1.0,
-        "net_shares": -106296
+        "net_shares": -113796
       },
       "JNJ": {
         "score": -1.0,
@@ -244,7 +244,7 @@
       },
       "WMT": {
         "score": -1.0,
-        "net_shares": -289835
+        "net_shares": -273810
       },
       "KO": {
         "score": -1.0,
@@ -254,13 +254,9 @@
         "score": 0.72,
         "net_shares": 154646
       },
-      "ADBE": {
-        "score": -1.0,
-        "net_shares": -50500
-      },
       "CRM": {
         "score": -0.942,
-        "net_shares": -134549
+        "net_shares": -134921
       },
       "CVX": {
         "score": -1.0,
