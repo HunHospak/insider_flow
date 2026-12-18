@@ -1,11 +1,11 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T02:42:09+00:00",
+  "generated_at": "2026-12-18T01:39:57+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "scanned": 40,
     "with_activity": 33,
     "accumulating": [
@@ -49,9 +49,9 @@
       {
         "ticker": "NVDA",
         "score": -1.0,
-        "net_shares": -1434350,
+        "net_shares": -98813,
         "buys": 0,
-        "sells": 21
+        "sells": 22
       },
       {
         "ticker": "AMZN",
@@ -70,23 +70,23 @@
       {
         "ticker": "META",
         "score": -1.0,
-        "net_shares": -126535,
+        "net_shares": -128001,
         "buys": 0,
-        "sells": 86
+        "sells": 91
       },
       {
         "ticker": "TSLA",
         "score": -1.0,
-        "net_shares": -2898,
+        "net_shares": -35868,
         "buys": 0,
-        "sells": 1
+        "sells": 3
       },
       {
         "ticker": "AVGO",
         "score": -1.0,
-        "net_shares": -702190,
+        "net_shares": -1403996,
         "buys": 0,
-        "sells": 16
+        "sells": 49
       },
       {
         "ticker": "LLY",
@@ -112,9 +112,9 @@
       {
         "ticker": "COST",
         "score": -1.0,
-        "net_shares": -2756,
+        "net_shares": -9773,
         "buys": 0,
-        "sells": 3
+        "sells": 6
       },
       {
         "ticker": "HD",
@@ -166,9 +166,9 @@
         "sells": 10
       },
       {
-        "ticker": "CVX",
+        "ticker": "CRM",
         "score": -1.0,
-        "net_shares": -190329,
+        "net_shares": -139097,
         "buys": 0,
         "sells": 7
       }
@@ -184,7 +184,7 @@
       },
       "NVDA": {
         "score": -1.0,
-        "net_shares": -1434350
+        "net_shares": -98813
       },
       "AMZN": {
         "score": -1.0,
@@ -196,15 +196,15 @@
       },
       "META": {
         "score": -1.0,
-        "net_shares": -126535
+        "net_shares": -128001
       },
       "TSLA": {
         "score": -1.0,
-        "net_shares": -2898
+        "net_shares": -35868
       },
       "AVGO": {
         "score": -1.0,
-        "net_shares": -702190
+        "net_shares": -1403996
       },
       "LLY": {
         "score": -1.0,
@@ -220,7 +220,7 @@
       },
       "COST": {
         "score": -1.0,
-        "net_shares": -2756
+        "net_shares": -9773
       },
       "HD": {
         "score": -1.0,
@@ -255,8 +255,8 @@
         "net_shares": 154646
       },
       "CRM": {
-        "score": -0.942,
-        "net_shares": -134921
+        "score": -1.0,
+        "net_shares": -139097
       },
       "CVX": {
         "score": -1.0,
