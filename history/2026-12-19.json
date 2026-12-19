@@ -1,13 +1,13 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T01:39:57+00:00",
+  "generated_at": "2026-12-19T01:31:50+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-19",
     "scanned": 40,
-    "with_activity": 33,
+    "with_activity": 34,
     "accumulating": [
       {
         "ticker": "INTC",
@@ -35,9 +35,9 @@
       {
         "ticker": "AAPL",
         "score": -1.0,
-        "net_shares": -495010,
+        "net_shares": -497522,
         "buys": 0,
-        "sells": 36
+        "sells": 38
       },
       {
         "ticker": "MSFT",
@@ -112,9 +112,9 @@
       {
         "ticker": "COST",
         "score": -1.0,
-        "net_shares": -9773,
+        "net_shares": -10638,
         "buys": 0,
-        "sells": 6
+        "sells": 7
       },
       {
         "ticker": "HD",
@@ -140,9 +140,9 @@
       {
         "ticker": "AMD",
         "score": -1.0,
-        "net_shares": -113796,
+        "net_shares": -163796,
         "buys": 0,
-        "sells": 41
+        "sells": 52
       },
       {
         "ticker": "JNJ",
@@ -166,17 +166,17 @@
         "sells": 10
       },
       {
-        "ticker": "CRM",
+        "ticker": "ADBE",
         "score": -1.0,
-        "net_shares": -139097,
+        "net_shares": -100000,
         "buys": 0,
-        "sells": 7
+        "sells": 10
       }
     ],
     "by_ticker": {
       "AAPL": {
         "score": -1.0,
-        "net_shares": -495010
+        "net_shares": -497522
       },
       "MSFT": {
         "score": -1.0,
@@ -220,7 +220,7 @@
       },
       "COST": {
         "score": -1.0,
-        "net_shares": -9773
+        "net_shares": -10638
       },
       "HD": {
         "score": -1.0,
@@ -236,7 +236,7 @@
       },
       "AMD": {
         "score": -1.0,
-        "net_shares": -113796
+        "net_shares": -163796
       },
       "JNJ": {
         "score": -1.0,
@@ -253,6 +253,10 @@
       "PEP": {
         "score": 0.72,
         "net_shares": 154646
+      },
+      "ADBE": {
+        "score": -1.0,
+        "net_shares": -100000
       },
       "CRM": {
         "score": -1.0,
@@ -284,7 +288,7 @@
       },
       "QCOM": {
         "score": -1.0,
-        "net_shares": -32524
+        "net_shares": -57747
       },
       "TXN": {
         "score": -1.0,
@@ -292,7 +296,7 @@
       },
       "DIS": {
         "score": -1.0,
-        "net_shares": -379593
+        "net_shares": -385022
       },
       "VZ": {
         "score": -1.0,
