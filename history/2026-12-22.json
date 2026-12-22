@@ -1,14 +1,21 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T01:31:50+00:00",
+  "generated_at": "2026-12-22T03:28:01+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-22",
     "scanned": 40,
     "with_activity": 34,
     "accumulating": [
+      {
+        "ticker": "ORCL",
+        "score": 1.0,
+        "net_shares": 25000,
+        "buys": 1,
+        "sells": 0
+      },
       {
         "ticker": "INTC",
         "score": 1.0,
@@ -35,9 +42,9 @@
       {
         "ticker": "AAPL",
         "score": -1.0,
-        "net_shares": -497522,
+        "net_shares": -495123,
         "buys": 0,
-        "sells": 38
+        "sells": 37
       },
       {
         "ticker": "MSFT",
@@ -49,9 +56,9 @@
       {
         "ticker": "NVDA",
         "score": -1.0,
-        "net_shares": -98813,
+        "net_shares": -68353,
         "buys": 0,
-        "sells": 22
+        "sells": 19
       },
       {
         "ticker": "AMZN",
@@ -70,9 +77,9 @@
       {
         "ticker": "META",
         "score": -1.0,
-        "net_shares": -128001,
+        "net_shares": -86426,
         "buys": 0,
-        "sells": 91
+        "sells": 84
       },
       {
         "ticker": "TSLA",
@@ -154,9 +161,9 @@
       {
         "ticker": "WMT",
         "score": -1.0,
-        "net_shares": -273810,
+        "net_shares": -289835,
         "buys": 0,
-        "sells": 19
+        "sells": 21
       },
       {
         "ticker": "KO",
@@ -176,7 +183,7 @@
     "by_ticker": {
       "AAPL": {
         "score": -1.0,
-        "net_shares": -497522
+        "net_shares": -495123
       },
       "MSFT": {
         "score": -1.0,
@@ -184,7 +191,7 @@
       },
       "NVDA": {
         "score": -1.0,
-        "net_shares": -98813
+        "net_shares": -68353
       },
       "AMZN": {
         "score": -1.0,
@@ -196,7 +203,7 @@
       },
       "META": {
         "score": -1.0,
-        "net_shares": -128001
+        "net_shares": -86426
       },
       "TSLA": {
         "score": -1.0,
@@ -244,7 +251,7 @@
       },
       "WMT": {
         "score": -1.0,
-        "net_shares": -273810
+        "net_shares": -289835
       },
       "KO": {
         "score": -1.0,
@@ -275,8 +282,8 @@
         "net_shares": -40619
       },
       "ORCL": {
-        "score": -0.004,
-        "net_shares": -193
+        "score": 1.0,
+        "net_shares": 25000
       },
       "CSCO": {
         "score": -1.0,
@@ -288,7 +295,7 @@
       },
       "QCOM": {
         "score": -1.0,
-        "net_shares": -57747
+        "net_shares": -47747
       },
       "TXN": {
         "score": -1.0,
@@ -300,7 +307,7 @@
       },
       "VZ": {
         "score": -1.0,
-        "net_shares": -9900
+        "net_shares": -8800
       },
       "GE": {
         "score": -1.0,
