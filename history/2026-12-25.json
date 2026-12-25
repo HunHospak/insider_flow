@@ -1,11 +1,11 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T02:53:23+00:00",
+  "generated_at": "2026-12-25T02:43:57+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "scanned": 40,
     "with_activity": 34,
     "accumulating": [
@@ -42,9 +42,9 @@
       {
         "ticker": "AAPL",
         "score": -1.0,
-        "net_shares": -495123,
+        "net_shares": -497603,
         "buys": 0,
-        "sells": 37
+        "sells": 38
       },
       {
         "ticker": "MSFT",
@@ -77,9 +77,9 @@
       {
         "ticker": "META",
         "score": -1.0,
-        "net_shares": -58952,
+        "net_shares": -60418,
         "buys": 0,
-        "sells": 74
+        "sells": 79
       },
       {
         "ticker": "TSLA",
@@ -91,9 +91,9 @@
       {
         "ticker": "AVGO",
         "score": -1.0,
-        "net_shares": -701806,
+        "net_shares": -768276,
         "buys": 0,
-        "sells": 33
+        "sells": 38
       },
       {
         "ticker": "LLY",
@@ -119,9 +119,9 @@
       {
         "ticker": "COST",
         "score": -1.0,
-        "net_shares": -10638,
+        "net_shares": -13111,
         "buys": 0,
-        "sells": 7
+        "sells": 8
       },
       {
         "ticker": "HD",
@@ -183,7 +183,7 @@
     "by_ticker": {
       "AAPL": {
         "score": -1.0,
-        "net_shares": -495123
+        "net_shares": -497603
       },
       "MSFT": {
         "score": -1.0,
@@ -203,7 +203,7 @@
       },
       "META": {
         "score": -1.0,
-        "net_shares": -58952
+        "net_shares": -60418
       },
       "TSLA": {
         "score": -1.0,
@@ -211,7 +211,7 @@
       },
       "AVGO": {
         "score": -1.0,
-        "net_shares": -701806
+        "net_shares": -768276
       },
       "LLY": {
         "score": -1.0,
@@ -227,7 +227,7 @@
       },
       "COST": {
         "score": -1.0,
-        "net_shares": -10638
+        "net_shares": -13111
       },
       "HD": {
         "score": -1.0,
@@ -267,7 +267,7 @@
       },
       "CRM": {
         "score": -1.0,
-        "net_shares": -139097
+        "net_shares": -139551
       },
       "CVX": {
         "score": -1.0,
@@ -295,7 +295,7 @@
       },
       "QCOM": {
         "score": -1.0,
-        "net_shares": -50247
+        "net_shares": -40247
       },
       "TXN": {
         "score": -1.0,
