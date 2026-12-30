@@ -1,11 +1,11 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T04:21:23+00:00",
+  "generated_at": "2026-12-30T02:55:55+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "scanned": 40,
     "with_activity": 33,
     "accumulating": [
@@ -63,9 +63,9 @@
       {
         "ticker": "GOOGL",
         "score": -1.0,
-        "net_shares": -547,
+        "net_shares": -464,
         "buys": 0,
-        "sells": 4
+        "sells": 3
       },
       {
         "ticker": "META",
@@ -192,7 +192,7 @@
       },
       "GOOGL": {
         "score": -1.0,
-        "net_shares": -547
+        "net_shares": -464
       },
       "META": {
         "score": -1.0,
