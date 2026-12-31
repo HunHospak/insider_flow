@@ -1,11 +1,11 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T02:55:55+00:00",
+  "generated_at": "2026-12-31T02:57:08+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "scanned": 40,
     "with_activity": 33,
     "accumulating": [
@@ -56,9 +56,9 @@
       {
         "ticker": "AMZN",
         "score": -1.0,
-        "net_shares": -72372,
+        "net_shares": -71372,
         "buys": 0,
-        "sells": 55
+        "sells": 54
       },
       {
         "ticker": "GOOGL",
@@ -98,9 +98,9 @@
       {
         "ticker": "V",
         "score": -1.0,
-        "net_shares": -126499,
+        "net_shares": -120624,
         "buys": 0,
-        "sells": 18
+        "sells": 17
       },
       {
         "ticker": "MA",
@@ -154,9 +154,9 @@
       {
         "ticker": "WMT",
         "score": -1.0,
-        "net_shares": -289835,
+        "net_shares": -285845,
         "buys": 0,
-        "sells": 21
+        "sells": 20
       },
       {
         "ticker": "KO",
@@ -188,7 +188,7 @@
       },
       "AMZN": {
         "score": -1.0,
-        "net_shares": -72372
+        "net_shares": -71372
       },
       "GOOGL": {
         "score": -1.0,
@@ -212,7 +212,7 @@
       },
       "V": {
         "score": -1.0,
-        "net_shares": -126499
+        "net_shares": -120624
       },
       "MA": {
         "score": -1.0,
@@ -244,7 +244,7 @@
       },
       "WMT": {
         "score": -1.0,
-        "net_shares": -289835
+        "net_shares": -285845
       },
       "KO": {
         "score": -1.0,
