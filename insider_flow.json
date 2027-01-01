@@ -1,11 +1,11 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T02:57:08+00:00",
+  "generated_at": "2027-01-01T03:03:15+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "scanned": 40,
     "with_activity": 33,
     "accumulating": [
@@ -35,9 +35,9 @@
       {
         "ticker": "AAPL",
         "score": -1.0,
-        "net_shares": -495204,
+        "net_shares": -234130,
         "buys": 0,
-        "sells": 37
+        "sells": 28
       },
       {
         "ticker": "MSFT",
@@ -70,9 +70,9 @@
       {
         "ticker": "META",
         "score": -1.0,
-        "net_shares": -60418,
+        "net_shares": -61884,
         "buys": 0,
-        "sells": 79
+        "sells": 84
       },
       {
         "ticker": "TSLA",
@@ -176,7 +176,7 @@
     "by_ticker": {
       "AAPL": {
         "score": -1.0,
-        "net_shares": -495204
+        "net_shares": -234130
       },
       "MSFT": {
         "score": -1.0,
@@ -196,7 +196,7 @@
       },
       "META": {
         "score": -1.0,
-        "net_shares": -60418
+        "net_shares": -61884
       },
       "TSLA": {
         "score": -1.0,
@@ -284,7 +284,7 @@
       },
       "QCOM": {
         "score": -1.0,
-        "net_shares": -40247
+        "net_shares": -40149
       },
       "TXN": {
         "score": -1.0,
