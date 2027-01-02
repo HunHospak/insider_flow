@@ -1,11 +1,11 @@
 {
   "service": "insider_flow",
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T03:03:15+00:00",
+  "generated_at": "2027-01-02T02:50:54+00:00",
   "status": "active",
   "ttl_hours": 48,
   "data": {
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "scanned": 40,
     "with_activity": 33,
     "accumulating": [
